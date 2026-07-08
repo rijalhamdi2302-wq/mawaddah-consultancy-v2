@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Mawaddah Consultancy | Peguam Syarie &amp; Perunding Faraid Malaysia</title>
+<meta name="description" content="Mawaddah Consultancy menawarkan khidmat perundingan Faraid, Wasiat, Hibah dan pentadbiran pusaka Islam di Malaysia. Hubungi Peguam Fadzli Harris melalui WhatsApp.">
+<meta name="theme-color" content="#0E3B2E">
+<meta property="og:title" content="Mawaddah Consultancy | Peguam Syarie & Perunding Faraid">
+<meta property="og:description" content="Faraid yang telus, keluarga yang harmoni.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%230E3B2E'/%3E%3Cg fill='none' stroke='%23C79A3D' stroke-width='5'%3E%3Crect x='28' y='28' width='44' height='44'/%3E%3Crect x='28' y='28' width='44' height='44' transform='rotate(45 50 50)'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@400..700&family=Jost:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ===================== NAVBAR ===================== -->
+<header class="navbar" id="navbar">
+  <div class="container navbar-inner">
+    <a href="#beranda" class="logo">
+      <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="6"><rect x="26" y="26" width="48" height="48"/><rect x="26" y="26" width="48" height="48" transform="rotate(45 50 50)"/></g></svg></span>
+      <span class="logo-text"><span class="logo-title">Mawaddah</span><span class="logo-sub">Consultancy</span></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#beranda" data-i18n="nav.home">Beranda</a>
+      <a href="#tentang-faraid" data-i18n="nav.faraid">Faraid</a>
+      <a href="#anggaran" data-i18n="nav.estimator">Anggaran</a>
+      <a href="#perkhidmatan" data-i18n="nav.services">Perkhidmatan</a>
+      <a href="#peguam" data-i18n="nav.lawyer">Peguam</a>
+      <a href="#faq" data-i18n="nav.faq">Soalan Lazim</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+        <span class="lang-pill-bg" id="langPillBg"></span>
+        <span class="lang-opt active" data-lang="ms">BM</span>
+        <span class="lang-opt" data-lang="en">EN</span>
+      </button>
+      <a href="#hubungi" class="btn btn-gold btn-small nav-cta-btn" data-i18n="nav.contact">Hubungi Kami</a>
+      <button class="hamburger" id="hamburger" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#beranda" data-i18n="nav.home">Beranda</a>
+  <a href="#tentang-faraid" data-i18n="nav.faraid_full">Tentang Faraid</a>
+  <a href="#anggaran" data-i18n="nav.estimator_full">Anggaran Faraid</a>
+  <a href="#perkhidmatan" data-i18n="nav.services">Perkhidmatan</a>
+  <a href="#proses" data-i18n="nav.process">Cara Bermula</a>
+  <a href="#peguam" data-i18n="nav.lawyer">Peguam</a>
+  <a href="#faq" data-i18n="nav.faq">Soalan Lazim</a>
+  <a href="#testimoni" data-i18n="nav.testimonials">Testimoni</a>
+  <div class="mobile-lang-row">
+    <span data-i18n="nav.language">Bahasa:</span>
+    <button class="lang-toggle" id="langToggleMobile" aria-label="Switch language">
+      <span class="lang-pill-bg" id="langPillBgMobile"></span>
+      <span class="lang-opt active" data-lang="ms">BM</span>
+      <span class="lang-opt" data-lang="en">EN</span>
+    </button>
+  </div>
+  <a href="#hubungi" class="btn btn-gold nav-cta" data-i18n="nav.contact">Hubungi Kami</a>
+</div>
+
+<main>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="beranda">
+  <div class="hero-pattern" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <span class="arabic-mark" lang="ar" dir="rtl" aria-hidden="true">مودة</span>
+    <p class="eyebrow reveal" data-i18n="hero.eyebrow">✦ Perundingan Shariah &amp; Faraid Malaysia</p>
+    <h1 class="hero-title reveal" data-i18n="hero.title">Faraid Yang Telus,<br>Keluarga Yang Harmoni.</h1>
+    <p class="hero-sub reveal" data-i18n="hero.sub">Mawaddah bermaksud kasih sayang &amp; keharmonian. Kami membantu keluarga menguruskan pembahagian harta pusaka mengikut hukum Syarak dengan jelas, sulit dan bertimbang rasa — supaya hak setiap waris terjaga tanpa mencetuskan perselisihan.</p>
+
+    <div class="hero-actions reveal">
+      <a href="#hubungi" class="btn btn-gold"><i class="fa-brands fa-whatsapp"></i> <span data-i18n="hero.cta1">WhatsApp Kami Sekarang</span></a>
+      <a href="#tentang-faraid" class="btn btn-outline" data-i18n="hero.cta2">Ketahui Tentang Faraid</a>
+    </div>
+
+    <div class="trust-strip reveal">
+      <span><i class="fa-solid fa-lock"></i> <span data-i18n="hero.trust1">Sulit &amp; Peribadi</span></span>
+      <span><i class="fa-solid fa-hand-holding-heart"></i> <span data-i18n="hero.trust2">Ikhlas &amp; Amanah</span></span>
+      <span><i class="fa-solid fa-scale-balanced"></i> <span data-i18n="hero.trust3">100% Fokus Syariah</span></span>
+      <span><i class="fa-brands fa-whatsapp"></i> <span data-i18n="hero.trust4">Respons Pantas</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT FARAID ===================== -->
+<section class="section section-ivory" id="tentang-faraid">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow eyebrow-dark" data-i18n="faraid.eyebrow">✦ Ilmu Faraid</p>
+      <h2><span data-i18n="faraid.title">Apakah Itu Faraid?</span> <span class="arabic-mark-inline" lang="ar" dir="rtl">الفرائض</span></h2>
+      <p class="section-lead" data-i18n="faraid.lead">Faraid ialah sistem pembahagian harta pusaka orang Islam yang ditetapkan oleh Allah SWT menerusi Al-Quran (terutamanya Surah An-Nisa') dan As-Sunnah. Ia menentukan secara tepat bahagian setiap waris yang layak — bukan mengikut adat, tekaan, atau persetujuan semata-mata.</p>
+    </div>
+
+    <div class="faraid-grid">
+      <div class="faraid-card reveal">
+        <div class="faraid-card-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+        <h3 data-i18n="faraid.card1.title">Waris Fardu</h3>
+        <p data-i18n="faraid.card1.desc">Waris yang menerima bahagian tetap yang telah ditetapkan Al-Quran — seperti 1/2, 1/3, 1/4, 1/6 atau 1/8. Contohnya suami, isteri, ibu, bapa dan anak perempuan.</p>
+      </div>
+      <div class="faraid-card reveal">
+        <div class="faraid-card-icon"><i class="fa-solid fa-people-roof"></i></div>
+        <h3 data-i18n="faraid.card2.title">Waris 'Asabah</h3>
+        <p data-i18n="faraid.card2.desc">Waris yang menerima baki harta selepas bahagian tetap diagihkan — seperti anak lelaki, bapa (dalam keadaan tertentu) dan saudara lelaki.</p>
+      </div>
+      <div class="faraid-card faraid-card-stat reveal">
+        <div class="faraid-stat-number" data-count="25">0</div>
+        <p class="faraid-stat-label" data-i18n="faraid.stat.label">Golongan waris berpotensi dalam hukum faraid</p>
+        <p class="faraid-stat-detail" data-i18n="faraid.stat.detail">15 lelaki &amp; 10 perempuan — namun bahagian sebenar bergantung sepenuhnya kepada siapa yang masih hidup semasa kematian berlaku.</p>
+      </div>
+    </div>
+
+    <div class="why-faraid reveal">
+      <h3 data-i18n="faraid.why.title">Kenapa Faraid Penting?</h3>
+      <ul class="check-list">
+        <li><i class="fa-solid fa-check"></i> <span data-i18n="faraid.why1">Mengelakkan pertikaian &amp; salah faham di kalangan ahli keluarga selepas kematian.</span></li>
+        <li><i class="fa-solid fa-check"></i> <span data-i18n="faraid.why2">Melaksanakan kewajipan agama — pembahagian faraid adalah wajib, bukan pilihan.</span></li>
+        <li><i class="fa-solid fa-check"></i> <span data-i18n="faraid.why3">Melindungi hak golongan yang mudah terpinggir seperti anak perempuan, ibu &amp; balu.</span></li>
+        <li><i class="fa-solid fa-check"></i> <span data-i18n="faraid.why4">Diperlukan untuk urusan rasmi seperti tuntutan KWSP, ASNB, tanah &amp; akaun bank si mati.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FARAID ESTIMATOR ===================== -->
+<section class="section section-emerald" id="anggaran">
+  <div class="hero-pattern hero-pattern-light" aria-hidden="true"></div>
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow" data-i18n="est.eyebrow">✦ Alat Interaktif</p>
+      <h2 class="light-heading" data-i18n="est.title">Anggaran Ringkas Faraid</h2>
+      <p class="section-lead light-lead" data-i18n="est.lead">Tandakan waris yang masih hidup untuk melihat anggaran mudah. Alat ini hanya membuat pengiraan automatik untuk kes yang melibatkan sekurang-kurangnya seorang anak lelaki (kes yang tiada isu 'Awl/Radd). Kes lain akan disyorkan untuk konsultasi terus.</p>
+    </div>
+
+    <div class="estimator-card reveal">
+      <div class="estimator-form">
+        <div class="form-group">
+          <label data-i18n="est.spouseQ">Adakah pasangan (suami/isteri) si mati masih hidup?</label>
+          <div class="radio-row">
+            <label class="radio-pill"><input type="radio" name="hasSpouse" value="yes" id="spouseYes"> <span data-i18n="est.yes">Ya</span></label>
+            <label class="radio-pill"><input type="radio" name="hasSpouse" value="no" id="spouseNo" checked> <span data-i18n="est.no">Tidak</span></label>
+          </div>
+        </div>
+
+        <div class="form-group" id="spouseTypeGroup" style="display:none;">
+          <label data-i18n="est.deceasedIs">Si mati adalah:</label>
+          <div class="radio-row">
+            <label class="radio-pill"><input type="radio" name="spouseType" value="wife" checked> <span data-i18n="est.male">Lelaki (isteri hidup)</span></label>
+            <label class="radio-pill"><input type="radio" name="spouseType" value="husband"> <span data-i18n="est.female">Perempuan (suami hidup)</span></label>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="numSons" data-i18n="est.sons">Bilangan anak lelaki</label>
+            <input type="number" id="numSons" min="0" max="20" value="0" inputmode="numeric">
+          </div>
+          <div class="form-group">
+            <label for="numDaughters" data-i18n="est.daughters">Bilangan anak perempuan</label>
+            <input type="number" id="numDaughters" min="0" max="20" value="0" inputmode="numeric">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <label class="checkbox-pill"><input type="checkbox" id="fatherAlive"> <span data-i18n="est.father">Bapa si mati masih hidup</span></label>
+          <label class="checkbox-pill"><input type="checkbox" id="motherAlive"> <span data-i18n="est.mother">Ibu si mati masih hidup</span></label>
+        </div>
+
+        <button class="btn btn-gold btn-block" id="calculateFaraidBtn">
+          <i class="fa-solid fa-calculator"></i> <span data-i18n="est.calcBtn">Kira Anggaran</span>
+        </button>
+      </div>
+
+      <div class="estimator-result" id="faraidResult">
+        <p class="estimator-placeholder"><i class="fa-solid fa-arrow-left"></i> <span data-i18n="est.placeholder">Isi maklumat di sebelah &amp; tekan "Kira Anggaran".</span></p>
+      </div>
+    </div>
+    <p class="estimator-disclaimer reveal"><i class="fa-solid fa-triangle-exclamation"></i> <span data-i18n="est.disclaimer">Anggaran ini untuk rujukan umum sahaja berdasarkan senario mudah. Setiap kes faraid adalah unik dan boleh melibatkan peraturan tambahan (Awl, Radd, Hijab, harta sepencarian, dll). Sila dapatkan pengesahan rasmi daripada Peguam Fadzli sebelum sebarang tindakan.</span></p>
+  </div>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section class="section section-ivory" id="perkhidmatan">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow eyebrow-dark" data-i18n="svc.eyebrow">✦ Khidmat Kami</p>
+      <h2 data-i18n="svc.title">Perkhidmatan Perundingan Syariah</h2>
+      <p class="section-lead" data-i18n="svc.lead">Daripada pengiraan faraid sehingga pentadbiran pusaka penuh — kami bantu anda memahami dan menyelesaikan setiap langkah.</p>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-calculator"></i></div>
+        <h3 data-i18n="svc.1.title">Konsultasi &amp; Pengiraan Faraid</h3>
+        <p data-i18n="svc.1.desc">Kenal pasti waris yang sah dan dapatkan pengiraan bahagian faraid yang tepat berdasarkan situasi keluarga sebenar.</p>
+        <button class="see-more-btn" data-target="svc-1"><span data-i18n="svc.seeMore">Lihat Lebih Lanjut</span> <i class="fa-solid fa-chevron-down"></i></button>
+        <ul class="see-more-content" id="svc-1">
+          <li data-i18n="svc.1.li1">Kenal pasti waris fardu &amp; 'asabah</li>
+          <li data-i18n="svc.1.li2">Semakan hijab (sekatan waris)</li>
+          <li data-i18n="svc.1.li3">Pengiraan kes ringkas &amp; kompleks (awl/radd)</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-file-signature"></i></div>
+        <h3 data-i18n="svc.2.title">Permohonan Sijil / Perakuan Faraid</h3>
+        <p data-i18n="svc.2.desc">Bantuan menyediakan dokumen dan mewakili permohonan di Mahkamah Syariah bagi mendapatkan Sijil Faraid rasmi.</p>
+        <button class="see-more-btn" data-target="svc-2"><span data-i18n="svc.seeMore">Lihat Lebih Lanjut</span> <i class="fa-solid fa-chevron-down"></i></button>
+        <ul class="see-more-content" id="svc-2">
+          <li data-i18n="svc.2.li1">Penyediaan afidavit &amp; borang permohonan</li>
+          <li data-i18n="svc.2.li2">Perwakilan di Mahkamah Rendah/Tinggi Syariah</li>
+          <li data-i18n="svc.2.li3">Koordinasi dengan Amanah Raya Berhad &amp; KWSP</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-feather-pointed"></i></div>
+        <h3 data-i18n="svc.3.title">Penyediaan Wasiat</h3>
+        <p data-i18n="svc.3.desc">Wasiat yang sah dari segi Syarak, terhad kepada maksimum 1/3 harta bersih, untuk melengkapkan perancangan pusaka anda.</p>
+        <button class="see-more-btn" data-target="svc-3"><span data-i18n="svc.seeMore">Lihat Lebih Lanjut</span> <i class="fa-solid fa-chevron-down"></i></button>
+        <ul class="see-more-content" id="svc-3">
+          <li data-i18n="svc.3.li1">Nasihat had 1/3 harta yang dibenarkan</li>
+          <li data-i18n="svc.3.li2">Pelantikan wasi &amp; saksi</li>
+          <li data-i18n="svc.3.li3">Semakan &amp; kemas kini wasiat sedia ada</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-hand-holding-heart"></i></div>
+        <h3 data-i18n="svc.4.title">Penyediaan Hibah</h3>
+        <p data-i18n="svc.4.desc">Dokumentasi pemberian harta semasa hayat (hibah) untuk perancangan harta yang lebih fleksibel &amp; segera.</p>
+        <button class="see-more-btn" data-target="svc-4"><span data-i18n="svc.seeMore">Lihat Lebih Lanjut</span> <i class="fa-solid fa-chevron-down"></i></button>
+        <ul class="see-more-content" id="svc-4">
+          <li data-i18n="svc.4.li1">Perjanjian hibah harta alih &amp; tak alih</li>
+          <li data-i18n="svc.4.li2">Hibah takaful &amp; KWSP</li>
+          <li data-i18n="svc.4.li3">Nasihat rukun &amp; syarat hibah sah</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-house-chimney"></i></div>
+        <h3 data-i18n="svc.5.title">Pentadbiran Harta Pusaka</h3>
+        <p data-i18n="svc.5.desc">Bantuan mendapatkan Surat Kuasa Mentadbir, Geran Probet &amp; tuntutan harta di ARB, JKPTG atau Mahkamah.</p>
+        <button class="see-more-btn" data-target="svc-5"><span data-i18n="svc.seeMore">Lihat Lebih Lanjut</span> <i class="fa-solid fa-chevron-down"></i></button>
+        <ul class="see-more-content" id="svc-5">
+          <li data-i18n="svc.5.li1">Surat Kuasa Mentadbir &amp; Geran Probet</li>
+          <li data-i18n="svc.5.li2">Tuntutan pusaka kecil &amp; pusaka besar</li>
+          <li data-i18n="svc.5.li3">Penyelesaian hutang &amp; harta sepencarian</li>
+        </ul>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon"><i class="fa-solid fa-mosque"></i></div>
+        <h3 data-i18n="svc.6.title">Guaman &amp; Perundingan Syariah</h3>
+        <p data-i18n="svc.6.desc">Khidmat runding am berkaitan isu kekeluargaan Islam, harta sepencarian, baitulmal dan wakaf.</p>
+        <button class="see-more-btn" data-target="svc-6"><span data-i18n="svc.seeMore">Lihat Lebih Lanjut</span> <i class="fa-solid fa-chevron-down"></i></button>
+        <ul class="see-more-content" id="svc-6">
+          <li data-i18n="svc.6.li1">Tuntutan harta sepencarian</li>
+          <li data-i18n="svc.6.li2">Isu Baitulmal &amp; Wakaf</li>
+          <li data-i18n="svc.6.li3">Rundingan &amp; mediasi kekeluargaan</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROCESS ===================== -->
+<section class="section section-emerald" id="proses">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow" data-i18n="proc.eyebrow">✦ Mudah &amp; Telus</p>
+      <h2 class="light-heading" data-i18n="proc.title">Cara Bermula</h2>
+      <p class="section-lead light-lead" data-i18n="proc.lead">Tiga langkah mudah untuk mendapatkan panduan Faraid yang anda perlukan.</p>
+    </div>
+
+    <div class="process-grid">
+      <div class="process-card reveal">
+        <div class="process-number">1</div>
+        <i class="fa-brands fa-whatsapp process-icon"></i>
+        <h3 data-i18n="proc.1.title">Hubungi Kami</h3>
+        <p data-i18n="proc.1.desc">WhatsApp kami atau isi borang ringkas dengan butiran situasi pusaka/faraid anda.</p>
+      </div>
+      <div class="process-card reveal">
+        <div class="process-number">2</div>
+        <i class="fa-solid fa-comments process-icon"></i>
+        <h3 data-i18n="proc.2.title">Konsultasi Awal</h3>
+        <p data-i18n="proc.2.desc">Peguam Fadzli akan membincangkan kes anda &amp; menerangkan langkah yang sesuai.</p>
+      </div>
+      <div class="process-card reveal">
+        <div class="process-number">3</div>
+        <i class="fa-solid fa-clipboard-check process-icon"></i>
+        <h3 data-i18n="proc.3.title">Panduan &amp; Bantuan Guaman</h3>
+        <p data-i18n="proc.3.desc">Dapatkan sebut harga telus &amp; bantuan penuh sehingga urusan pusaka selesai.</p>
+      </div>
+    </div>
+
+    <div class="process-cta reveal">
+      <a href="#hubungi" class="btn btn-gold"><i class="fa-brands fa-whatsapp"></i> <span data-i18n="proc.cta">Mulakan Sekarang</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT LAWYER ===================== -->
+<section class="section section-ivory" id="peguam">
+  <div class="container">
+    <div class="lawyer-wrap reveal">
+      <div class="lawyer-avatar-col">
+        <div class="lawyer-avatar"><span>FH</span></div>
+      </div>
+      <div class="lawyer-info-col">
+        <p class="eyebrow eyebrow-dark" data-i18n="lwyr.eyebrow">✦ Peguam &amp; Perunding</p>
+        <h2>Fadzli Harris Bin Md Rusli</h2>
+        <p class="lawyer-title" data-i18n="lwyr.title">Peguam Syarie &amp; Perunding Faraid</p>
+
+        <p class="lawyer-bio" data-i18n="lwyr.bio">Encik Fadzli Harris membawa hampir 10 tahun pengalaman dalam bidang guaman Syariah. Beliau memegang Ijazah Sarjana Muda Syariah dari Universiti Mu'tah, Jordan, serta Diploma Lepasan Ijazah dalam Pentadbiran Kehakiman Islam dari Universiti Islam Antarabangsa Malaysia (IIUM). Kini, beliau menumpukan perkhidmatan kepada Faraid, Wasiat, Hibah dan pentadbiran pusaka Islam melalui Mawaddah Consultancy.</p>
+
+        <ul class="lawyer-credentials">
+          <li><i class="fa-solid fa-briefcase"></i> <span data-i18n="lwyr.cred1">Hampir 10 tahun pengalaman sebagai Peguam Syarie</span></li>
+          <li><i class="fa-solid fa-graduation-cap"></i> <span data-i18n="lwyr.cred2">Ijazah Sarjana Muda Syariah — Universiti Mu'tah, Jordan</span></li>
+          <li><i class="fa-solid fa-graduation-cap"></i> <span data-i18n="lwyr.cred3">Diploma Lepasan Ijazah, Pentadbiran Kehakiman Islam — IIUM</span></li>
+          <li><i class="fa-solid fa-scale-balanced"></i> <span data-i18n="lwyr.cred4">Fokus Amalan: Faraid, Wasiat, Hibah &amp; Pentadbiran Pusaka Islam</span></li>
+          <li><i class="fa-solid fa-location-dot"></i> <span data-i18n="lwyr.cred5">Berkhidmat dari Kedah, untuk seluruh Malaysia</span></li>
+        </ul>
+
+        <a href="#hubungi" class="btn btn-outline-dark" data-i18n="lwyr.cta">Buat Janji Temu</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="section section-emerald" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow" data-i18n="faq.eyebrow">✦ Soalan Lazim</p>
+      <h2 class="light-heading" data-i18n="faq.title">Soalan Lazim Tentang Faraid</h2>
+    </div>
+
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-question"><span data-i18n="faq.q1">Apakah itu Faraid?</span> <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-answer"><p data-i18n="faq.a1">Faraid ialah sistem pembahagian harta pusaka orang Islam berdasarkan Al-Quran (terutamanya Surah An-Nisa') dan As-Sunnah. Ia menetapkan secara tepat bahagian setiap waris yang layak, dan pelaksanaannya adalah wajib — bukan pilihan.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question"><span data-i18n="faq.q2">Siapa yang layak menjadi waris?</span> <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-answer"><p data-i18n="faq.a2">Terdapat 25 golongan waris berpotensi dalam ilmu faraid (15 lelaki, 10 perempuan). Namun bahagian sebenar bergantung kepada siapa yang masih hidup semasa kematian — kehadiran seorang waris tertentu boleh menyekat (hijab) waris yang lain daripada menerima bahagian.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question"><span data-i18n="faq.q3">Bolehkah wasiat mengubah pembahagian faraid?</span> <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-answer"><p data-i18n="faq.a3">Wasiat yang sah dilaksanakan dahulu, tetapi terhad kepada maksimum 1/3 daripada harta bersih. Wasiat tidak boleh diberikan kepada waris faraid yang sedia layak, melainkan seluruh waris lain bersetuju selepas kematian berlaku.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question"><span data-i18n="faq.q4">Bagaimana untuk memohon Sijil/Perakuan Faraid?</span> <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-answer"><p data-i18n="faq.a4">Permohonan dibuat di Mahkamah Syariah negeri berkenaan — biasanya Mahkamah Rendah Syariah untuk harta pusaka bernilai RM100,000 ke bawah, dan Mahkamah Tinggi Syariah untuk nilai lebih tinggi atau kes berlapis (munasakhat). Dokumen yang diperlukan termasuk sijil kematian, dokumen pengenalan waris &amp; senarai harta.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question"><span data-i18n="faq.q5">Adakah faraid terpakai untuk KWSP, ASB &amp; takaful?</span> <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-answer"><p data-i18n="faq.a5">Bergantung kepada jenis penamaan. Penama KWSP/takaful lazimnya bertindak sebagai pemegang amanah, dan wang tersebut tetap perlu diagihkan mengikut faraid — melainkan terdapat hibah atau wasiat sah yang berasingan. Setiap kes perlu disemak secara berasingan.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question"><span data-i18n="faq.q6">Berapa lama proses keseluruhan pusaka mengambil masa?</span> <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-answer"><p data-i18n="faq.a6">Ia bergantung kepada nilai &amp; kerumitan harta, bilangan waris, serta kelengkapan dokumen. Kes yang ringkas &amp; lengkap dokumennya boleh selesai dalam beberapa bulan, manakala kes kompleks atau bertikai boleh mengambil masa yang lebih panjang.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question"><span data-i18n="faq.q7">Apa beza Faraid, Wasiat &amp; Hibah?</span> <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-answer"><p data-i18n="faq.a7"><strong>Faraid</strong> — pembahagian wajib selepas kematian mengikut ketetapan syarak. <strong>Wasiat</strong> — arahan pembahagian sebahagian kecil harta (maksimum 1/3) yang berkuat kuasa selepas kematian. <strong>Hibah</strong> — pemberian harta semasa hayat pemberi, berkuat kuasa serta-merta.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== CONTACT (3 WAYS) ===================== -->
+<section class="section section-emerald" id="hubungi">
+  <div class="hero-pattern hero-pattern-light" aria-hidden="true"></div>
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow" data-i18n="contact.eyebrow">✦ Hubungi Kami</p>
+      <h2 class="light-heading" data-i18n="contact.title">3 Cara Mudah Untuk Hubungi Kami</h2>
+      <p class="section-lead light-lead" data-i18n="contact.lead">Pilih cara yang paling sesuai untuk anda — semua akan menghubungkan terus ke WhatsApp kami.</p>
+    </div>
+
+    <div class="contact-tabs reveal">
+      <div class="tab-list" id="tabList">
+        <span class="tab-indicator" id="tabIndicator"></span>
+        <button class="tab-btn active" data-tab="form"><i class="fa-solid fa-file-lines"></i> <span data-i18n="contact.tab1">Isi Borang</span></button>
+        <button class="tab-btn" data-tab="chat"><i class="fa-brands fa-whatsapp"></i> <span data-i18n="contact.tab2">Chat Terus</span></button>
+        <button class="tab-btn" data-tab="price"><i class="fa-solid fa-tag"></i> <span data-i18n="contact.tab3">Tanya Harga</span></button>
+      </div>
+
+      <div class="contact-wrap">
+        <!-- PANEL 1: FORM -->
+        <div class="tab-panel active" id="panel-form">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="cName" data-i18n="contact.name">Nama Penuh *</label>
+              <input type="text" id="cName" required data-i18n-placeholder="contact.namePh" placeholder="Nama anda">
+            </div>
+            <div class="form-group">
+              <label for="cPhone" data-i18n="contact.phone">No. Telefon *</label>
+              <input type="tel" id="cPhone" required placeholder="012-3456789">
+            </div>
+            <div class="form-group">
+              <label for="cService" data-i18n="contact.service">Perkhidmatan Diperlukan</label>
+              <select id="cService">
+                <option data-i18n="svcopt.1">Konsultasi &amp; Pengiraan Faraid</option>
+                <option data-i18n="svcopt.2">Permohonan Sijil Faraid</option>
+                <option data-i18n="svcopt.3">Penyediaan Wasiat</option>
+                <option data-i18n="svcopt.4">Penyediaan Hibah</option>
+                <option data-i18n="svcopt.5">Pentadbiran Harta Pusaka</option>
+                <option data-i18n="svcopt.6">Lain-lain</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="cMessage" data-i18n="contact.msg">Butiran Ringkas Kes (pilihan)</label>
+              <textarea id="cMessage" rows="3" data-i18n-placeholder="contact.msgPh" placeholder="Contoh: Saya ingin tahu bahagian faraid untuk isteri, 2 anak lelaki dan 1 anak perempuan."></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold btn-block"><i class="fa-brands fa-whatsapp"></i> <span data-i18n="contact.send">Hantar Melalui WhatsApp</span></button>
+            <p class="form-note" data-i18n="contact.formNote">Butang ini akan membuka WhatsApp anda dengan mesej yang telah disediakan. Anda perlu menekan "Hantar" secara manual di WhatsApp.</p>
+          </form>
+        </div>
+
+        <!-- PANEL 2: DIRECT CHAT -->
+        <div class="tab-panel" id="panel-chat">
+          <div class="panel-center">
+            <div class="panel-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <h3 data-i18n="contact.chatTitle">Borak Terus Dengan Peguam Fadzli</h3>
+            <p data-i18n="contact.chatDesc">Ada soalan pantas? Terus berbual dengan kami di WhatsApp — tiada borang diperlukan.</p>
+            <a href="#" id="directChatBtn" target="_blank" rel="noopener" class="btn btn-gold btn-large"><i class="fa-brands fa-whatsapp"></i> <span data-i18n="contact.chatBtn">Mula Chat di WhatsApp</span></a>
+          </div>
+        </div>
+
+        <!-- PANEL 3: ASK PRICE -->
+        <div class="tab-panel" id="panel-price">
+          <div class="panel-center">
+            <div class="panel-icon"><i class="fa-solid fa-tags"></i></div>
+            <h3 data-i18n="contact.priceTitle">Tanya Anggaran Harga</h3>
+            <p data-i18n="contact.priceDesc">Pilih perkhidmatan yang anda perlukan, dan kami akan sediakan mesej WhatsApp untuk anda.</p>
+            <div class="form-group price-select-group">
+              <select id="priceService">
+                <option data-i18n="svcopt.1">Konsultasi &amp; Pengiraan Faraid</option>
+                <option data-i18n="svcopt.2">Permohonan Sijil Faraid</option>
+                <option data-i18n="svcopt.3">Penyediaan Wasiat</option>
+                <option data-i18n="svcopt.4">Penyediaan Hibah</option>
+                <option data-i18n="svcopt.5">Pentadbiran Harta Pusaka</option>
+                <option data-i18n="svcopt.6">Lain-lain</option>
+              </select>
+            </div>
+            <button id="priceBtn" class="btn btn-gold btn-large"><i class="fa-brands fa-whatsapp"></i> <span data-i18n="contact.priceBtn">Tanya Anggaran Harga</span></button>
+          </div>
+        </div>
+
+        <div class="contact-side">
+          <div class="contact-info-card">
+            <i class="fa-brands fa-whatsapp"></i>
+            <h3 data-i18n="contact.sideWa">WhatsApp / Telefon</h3>
+            <a href="tel:+601110544175">+60 11-1054 4175</a>
+          </div>
+          <div class="contact-info-card">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <h3 data-i18n="contact.sideArea">Kawasan Perkhidmatan</h3>
+            <p data-i18n="contact.sideAreaDesc">Berkhidmat dari Kedah untuk seluruh Malaysia — temujanji melalui WhatsApp / dalam talian.</p>
+          </div>
+          <div class="contact-info-card">
+            <i class="fa-solid fa-clock"></i>
+            <h3 data-i18n="contact.sideHours">Waktu Respons</h3>
+            <p data-i18n="contact.sideHoursDesc">Isnin – Sabtu, 9:00 pagi – 6:00 petang</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="6"><rect x="26" y="26" width="48" height="48"/><rect x="26" y="26" width="48" height="48" transform="rotate(45 50 50)"/></g></svg></span>
+      <div>
+        <p class="footer-title">Mawaddah Consultancy</p>
+        <p class="footer-tagline" data-i18n="footer.tagline">Faraid Yang Telus, Keluarga Yang Harmoni.</p>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="#tentang-faraid" data-i18n="nav.faraid_full">Tentang Faraid</a>
+      <a href="#perkhidmatan" data-i18n="nav.services">Perkhidmatan</a>
+      <a href="#peguam" data-i18n="nav.lawyer">Peguam</a>
+      <a href="#faq" data-i18n="nav.faq">Soalan Lazim</a>
+      <a href="#hubungi" data-i18n="nav.contact_short">Hubungi</a>
+    </div>
+    <div class="footer-contact">
+      <a href="https://wa.me/601110544175" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> +60 11-1054 4175</a>
+    </div>
+  </div>
+  <div class="container">
+    <p class="footer-disclaimer" data-i18n="footer.disclaimer">Kandungan di laman ini adalah untuk tujuan rujukan dan pendidikan umum sahaja, dan tidak membentuk nasihat guaman rasmi bagi sesuatu kes tertentu. Setiap kes faraid adalah unik. Sila dapatkan konsultasi khusus sebelum membuat sebarang keputusan berkaitan pembahagian harta pusaka.</p>
+    <p class="footer-copy">© <span id="year"></span> Mawaddah Consultancy. <span data-i18n="footer.rights">Hak cipta terpelihara.</span></p>
+  </div>
+</footer>
+
+<a href="https://wa.me/601110544175?text=Assalamualaikum%2C%20saya%20ingin%20bertanya%20tentang%20perkhidmatan%20Faraid%2FWasiat%2FHibah." target="_blank" rel="noopener" class="whatsapp-float" id="whatsappFloat" aria-label="WhatsApp Mawaddah Consultancy">
+  <i class="fa-brands fa-whatsapp"></i>
+  <span class="whatsapp-ping"></span>
+</a>
+
+<button id="backToTop" class="back-to-top" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- Mobile sticky bottom bar -->
+<div class="mobile-bottom-bar" id="mobileBottomBar">
+  <a href="tel:+601110544175" class="bottom-bar-btn bottom-bar-call"><i class="fa-solid fa-phone"></i> <span data-i18n="bottombar.call">Panggil</span></a>
+  <a href="https://wa.me/601110544175?text=Assalamualaikum%2C%20saya%20ingin%20bertanya%20tentang%20perkhidmatan%20Faraid%2FWasiat%2FHibah." target="_blank" rel="noopener" class="bottom-bar-btn bottom-bar-wa"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
